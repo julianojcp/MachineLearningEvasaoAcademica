@@ -1,0 +1,1001 @@
+nome_aluno,numero_presenca,numero_faltas,media_nota_todas_disciplinas,media_dias_atraso_mensalidades,media_acessos_mensais_plataforma_ead,classificacao_risco
+Estudante ID 1792,195,5,7.52,3,43,normal
+Estudante ID 1442,187,13,9.57,1,43,normal
+Estudante ID 1126,186,14,9.12,4,45,normal
+Estudante ID 1156,180,20,7.02,4,70,normal
+Estudante ID 1817,101,99,4.56,12,9,risco de evasão
+Estudante ID 1226,200,0,8.08,3,34,normal
+Estudante ID 1339,129,71,3.44,51,1,risco de evasão
+Estudante ID 1865,121,79,5.41,59,9,risco de evasão
+Estudante ID 1076,194,6,9.49,0,56,normal
+Estudante ID 1815,97,103,2.29,32,3,risco de evasão
+Estudante ID 1570,185,15,9.86,4,62,normal
+Estudante ID 1863,99,101,1.93,42,8,risco de evasão
+Estudante ID 1072,191,9,9.82,1,30,normal
+Estudante ID 1841,138,62,3.85,54,9,risco de evasão
+Estudante ID 1016,179,21,8.2,3,22,normal
+Estudante ID 1630,193,7,7.52,3,22,normal
+Estudante ID 1658,191,9,8.08,2,22,normal
+Estudante ID 1142,172,28,7.2,0,35,normal
+Estudante ID 1330,190,10,7.56,0,20,normal
+Estudante ID 1034,196,4,9.68,3,53,normal
+Estudante ID 1712,192,8,7.79,0,52,normal
+Estudante ID 1991,98,102,2.01,34,4,risco de evasão
+Estudante ID 1389,104,96,5.43,18,1,risco de evasão
+Estudante ID 1770,193,7,9.47,3,73,normal
+Estudante ID 1861,152,48,2.29,54,11,risco de evasão
+Estudante ID 1629,151,49,1.99,48,8,risco de evasão
+Estudante ID 1219,140,60,2.98,12,8,risco de evasão
+Estudante ID 1044,184,16,9.11,1,79,normal
+Estudante ID 1516,193,7,7.2,0,68,normal
+Estudante ID 1591,124,76,1.22,17,6,risco de evasão
+Estudante ID 1056,188,12,8.22,3,75,normal
+Estudante ID 1161,95,105,2.09,34,9,risco de evasão
+Estudante ID 1533,138,62,4.44,26,6,risco de evasão
+Estudante ID 1728,176,24,8.58,2,73,normal
+Estudante ID 1402,197,3,8.05,1,54,normal
+Estudante ID 1876,178,22,7.48,3,35,normal
+Estudante ID 1889,93,107,3.32,56,7,risco de evasão
+Estudante ID 1883,123,77,3.69,26,2,risco de evasão
+Estudante ID 1387,135,65,5.29,47,4,risco de evasão
+Estudante ID 1362,195,5,9.93,2,47,normal
+Estudante ID 1408,176,24,7.15,0,51,normal
+Estudante ID 1491,152,48,2.53,26,6,risco de evasão
+Estudante ID 1349,155,45,1.84,51,10,risco de evasão
+Estudante ID 1850,184,16,9.3,4,20,normal
+Estudante ID 1689,124,76,1.89,52,11,risco de evasão
+Estudante ID 1586,191,9,8.84,1,78,normal
+Estudante ID 1098,173,27,8.4,0,73,normal
+Estudante ID 1692,179,21,9.43,2,40,normal
+Estudante ID 1184,188,12,7.43,3,51,normal
+Estudante ID 1800,192,8,7.51,2,48,normal
+Estudante ID 1436,176,24,9.99,4,68,normal
+Estudante ID 1225,123,77,4.74,25,6,risco de evasão
+Estudante ID 1205,111,89,4.92,31,1,risco de evasão
+Estudante ID 1500,200,0,8.61,0,38,normal
+Estudante ID 1926,172,28,7.35,0,32,normal
+Estudante ID 1479,122,78,4.73,51,0,risco de evasão
+Estudante ID 1917,137,63,3.55,30,11,risco de evasão
+Estudante ID 1260,197,3,8.79,4,53,normal
+Estudante ID 1851,155,45,3.59,42,9,risco de evasão
+Estudante ID 1798,188,12,9.12,1,55,normal
+Estudante ID 1288,183,17,9.85,3,71,normal
+Estudante ID 1278,183,17,8.32,4,71,normal
+Estudante ID 1295,119,81,2.39,26,11,risco de evasão
+Estudante ID 1210,199,1,7.08,2,32,normal
+Estudante ID 1398,195,5,9.33,4,48,normal
+Estudante ID 1458,181,19,7.67,4,61,normal
+Estudante ID 1329,119,81,3.34,34,10,risco de evasão
+Estudante ID 1504,189,11,9.71,2,47,normal
+Estudante ID 1143,110,90,4.03,24,0,risco de evasão
+Estudante ID 1738,198,2,8.42,3,41,normal
+Estudante ID 1965,123,77,2.15,58,1,risco de evasão
+Estudante ID 1138,180,20,9.61,1,69,normal
+Estudante ID 1064,199,1,8.27,0,65,normal
+Estudante ID 1152,182,18,7.86,3,46,normal
+Estudante ID 1755,149,51,4.17,26,5,risco de evasão
+Estudante ID 1513,154,46,3.96,16,9,risco de evasão
+Estudante ID 1132,189,11,7.23,0,28,normal
+Estudante ID 1873,143,57,4.13,32,10,risco de evasão
+Estudante ID 1964,175,25,8.28,1,31,normal
+Estudante ID 1263,109,91,4.77,11,0,risco de evasão
+Estudante ID 1139,139,61,1.65,34,7,risco de evasão
+Estudante ID 1426,185,15,8.78,1,79,normal
+Estudante ID 1065,148,52,3.81,50,3,risco de evasão
+Estudante ID 1189,91,109,2.82,56,3,risco de evasão
+Estudante ID 1684,192,8,7.91,0,75,normal
+Estudante ID 1878,174,26,9.37,2,21,normal
+Estudante ID 1213,151,49,3.63,16,2,risco de evasão
+Estudante ID 1751,99,101,4.99,54,10,risco de evasão
+Estudante ID 1021,94,106,4.94,29,9,risco de evasão
+Estudante ID 1697,95,105,3.01,15,5,risco de evasão
+Estudante ID 1050,187,13,9.21,2,45,normal
+Estudante ID 1556,175,25,9.05,2,33,normal
+Estudante ID 1282,195,5,7.63,3,30,normal
+Estudante ID 1575,105,95,1.29,30,5,risco de evasão
+Estudante ID 1649,130,70,1.28,50,0,risco de evasão
+Estudante ID 1903,101,99,2.15,36,3,risco de evasão
+Estudante ID 1588,185,15,8.33,4,28,normal
+Estudante ID 1063,125,75,3.01,50,9,risco de evasão
+Estudante ID 1358,179,21,8.27,3,38,normal
+Estudante ID 1335,144,56,1.34,18,8,risco de evasão
+Estudante ID 1110,192,8,7.84,0,65,normal
+Estudante ID 1198,193,7,7.33,4,54,normal
+Estudante ID 1430,191,9,8.34,2,62,normal
+Estudante ID 1017,133,67,3.53,21,1,risco de evasão
+Estudante ID 1179,153,47,3.22,33,6,risco de evasão
+Estudante ID 1449,105,95,3.94,20,10,risco de evasão
+Estudante ID 1578,187,13,9.29,2,23,normal
+Estudante ID 1524,178,22,9.04,3,30,normal
+Estudante ID 1401,135,65,1.54,41,11,risco de evasão
+Estudante ID 1240,195,5,9.27,3,57,normal
+Estudante ID 1396,175,25,9.79,0,20,normal
+Estudante ID 1051,153,47,2.74,18,9,risco de evasão
+Estudante ID 1735,147,53,1.89,40,0,risco de evasão
+Estudante ID 1015,143,57,1.08,29,7,risco de evasão
+Estudante ID 1272,182,18,7.75,4,52,normal
+Estudante ID 1939,141,59,2.07,33,9,risco de evasão
+Estudante ID 1146,198,2,8.44,2,64,normal
+Estudante ID 1573,138,62,2.64,24,3,risco de evasão
+Estudante ID 1456,175,25,8.05,3,49,normal
+Estudante ID 1123,101,99,1.86,14,11,risco de evasão
+Estudante ID 1947,145,55,4.71,52,1,risco de evasão
+Estudante ID 1281,131,69,4.36,55,1,risco de evasão
+Estudante ID 1779,106,94,1.18,38,11,risco de evasão
+Estudante ID 1347,103,97,5.05,12,8,risco de evasão
+Estudante ID 1235,153,47,4.53,52,1,risco de evasão
+Estudante ID 1003,155,45,2.06,31,9,risco de evasão
+Estudante ID 1908,174,26,8.62,1,33,normal
+Estudante ID 1100,200,0,9.93,4,72,normal
+Estudante ID 1846,192,8,7.29,0,66,normal
+Estudante ID 1222,175,25,9.39,4,51,normal
+Estudante ID 1632,190,10,8.78,2,40,normal
+Estudante ID 1384,190,10,7.99,2,73,normal
+Estudante ID 1209,125,75,4.27,33,0,risco de evasão
+Estudante ID 1811,141,59,5.3,40,5,risco de evasão
+Estudante ID 1579,120,80,5.43,54,2,risco de evasão
+Estudante ID 1988,181,19,8.48,3,79,normal
+Estudante ID 1774,175,25,9.7,2,36,normal
+Estudante ID 1888,184,16,9.06,2,63,normal
+Estudante ID 1828,197,3,9.96,4,41,normal
+Estudante ID 1776,175,25,7.9,2,38,normal
+Estudante ID 1529,128,72,2.6,47,10,risco de evasão
+Estudante ID 1308,194,6,9.58,2,40,normal
+Estudante ID 1962,182,18,7.24,1,49,normal
+Estudante ID 1361,129,71,2.99,43,2,risco de evasão
+Estudante ID 1337,138,62,3.41,39,9,risco de evasão
+Estudante ID 1496,172,28,7.95,1,41,normal
+Estudante ID 1448,184,16,8.91,4,77,normal
+Estudante ID 1631,132,68,2.32,54,2,risco de evasão
+Estudante ID 1088,178,22,8.71,4,48,normal
+Estudante ID 1049,97,103,2.45,49,8,risco de evasão
+Estudante ID 1305,115,85,5.34,18,1,risco de evasão
+Estudante ID 1978,199,1,8.03,1,29,normal
+Estudante ID 1794,197,3,8.95,3,37,normal
+Estudante ID 1935,134,66,5.47,24,3,risco de evasão
+Estudante ID 1605,137,63,2.23,40,6,risco de evasão
+Estudante ID 1977,99,101,3.18,29,1,risco de evasão
+Estudante ID 1485,100,100,5.23,23,0,risco de evasão
+Estudante ID 1229,119,81,1.51,25,11,risco de evasão
+Estudante ID 1992,197,3,7.34,1,47,normal
+Estudante ID 1027,127,73,4.32,46,0,risco de evasão
+Estudante ID 1761,97,103,1.06,37,9,risco de evasão
+Estudante ID 1911,133,67,4.75,23,9,risco de evasão
+Estudante ID 1118,192,8,8.43,1,64,normal
+Estudante ID 1839,128,72,1.69,18,10,risco de evasão
+Estudante ID 1163,138,62,2.53,19,0,risco de evasão
+Estudante ID 1463,124,76,4.9,20,8,risco de evasão
+Estudante ID 1462,177,23,7.54,2,47,normal
+Estudante ID 1019,108,92,1.43,58,5,risco de evasão
+Estudante ID 1079,150,50,2.47,39,1,risco de evasão
+Estudante ID 1420,188,12,9.98,1,20,normal
+Estudante ID 1055,126,74,4.93,43,4,risco de evasão
+Estudante ID 1994,197,3,8.82,4,24,normal
+Estudante ID 1244,182,18,7.26,0,70,normal
+Estudante ID 1388,189,11,9.55,1,25,normal
+Estudante ID 1451,154,46,2.23,25,10,risco de evasão
+Estudante ID 1506,199,1,7.77,2,56,normal
+Estudante ID 1059,118,82,1.09,29,3,risco de evasão
+Estudante ID 1455,101,99,2.02,56,2,risco de evasão
+Estudante ID 1202,198,2,9.86,4,48,normal
+Estudante ID 1522,184,16,8.98,2,61,normal
+Estudante ID 1801,104,96,3.28,58,7,risco de evasão
+Estudante ID 1503,133,67,5.31,52,11,risco de evasão
+Estudante ID 1640,194,6,8.27,2,61,normal
+Estudante ID 1699,132,68,4.2,40,9,risco de evasão
+Estudante ID 1559,129,71,2.63,32,9,risco de evasão
+Estudante ID 1771,153,47,3.04,13,8,risco de evasão
+Estudante ID 1502,190,10,8.67,4,34,normal
+Estudante ID 1958,193,7,8.55,1,22,normal
+Estudante ID 1407,106,94,4.63,10,7,risco de evasão
+Estudante ID 1345,96,104,1.69,18,10,risco de evasão
+Estudante ID 1928,181,19,9.34,0,67,normal
+Estudante ID 1858,189,11,8.7,0,35,normal
+Estudante ID 1033,128,72,4.18,31,10,risco de evasão
+Estudante ID 1446,184,16,8.14,1,60,normal
+Estudante ID 1677,120,80,4.66,37,0,risco de evasão
+Estudante ID 1986,195,5,7.28,4,38,normal
+Estudante ID 1093,113,87,3.48,54,5,risco de evasão
+Estudante ID 1439,131,69,4.91,50,10,risco de evasão
+Estudante ID 1787,138,62,1.8,19,1,risco de evasão
+Estudante ID 1020,174,26,8.22,0,58,normal
+Estudante ID 1499,132,68,3.37,32,8,risco de evasão
+Estudante ID 1164,176,24,9.08,0,28,normal
+Estudante ID 1746,184,16,7.47,3,40,normal
+Estudante ID 1764,173,27,9.2,3,28,normal
+Estudante ID 1392,178,22,7.13,3,34,normal
+Estudante ID 1090,176,24,7.84,2,40,normal
+Estudante ID 1932,180,20,7.14,1,20,normal
+Estudante ID 1757,148,52,2.11,29,2,risco de evasão
+Estudante ID 1368,185,15,8.78,4,64,normal
+Estudante ID 1796,191,9,8.47,2,46,normal
+Estudante ID 1221,145,55,2.95,55,8,risco de evasão
+Estudante ID 1849,107,93,4.55,19,10,risco de evasão
+Estudante ID 1498,173,27,7.37,2,55,normal
+Estudante ID 1191,92,108,4.2,19,2,risco de evasão
+Estudante ID 1113,154,46,4.3,37,4,risco de evasão
+Estudante ID 1791,140,60,5.46,35,0,risco de evasão
+Estudante ID 1750,178,22,9.78,0,43,normal
+Estudante ID 1445,154,46,4.38,46,5,risco de evasão
+Estudante ID 1108,172,28,7.73,1,28,normal
+Estudante ID 1180,200,0,7.06,3,61,normal
+Estudante ID 1696,171,29,7.42,3,58,normal
+Estudante ID 1410,181,19,9.05,1,23,normal
+Estudante ID 1973,134,66,3.48,28,5,risco de evasão
+Estudante ID 1802,176,24,8.19,1,44,normal
+Estudante ID 1380,180,20,9.35,0,72,normal
+Estudante ID 1214,175,25,8.62,2,47,normal
+Estudante ID 1893,110,90,2.97,34,6,risco de evasão
+Estudante ID 1638,192,8,8.35,0,57,normal
+Estudante ID 1415,110,90,1.51,40,9,risco de evasão
+Estudante ID 1642,190,10,7.77,0,48,normal
+Estudante ID 1747,143,57,5.16,38,7,risco de evasão
+Estudante ID 1285,100,100,3.79,59,4,risco de evasão
+Estudante ID 1066,185,15,7.09,4,29,normal
+Estudante ID 1957,148,52,1.76,18,7,risco de evasão
+Estudante ID 1660,178,22,9.41,3,39,normal
+Estudante ID 1982,182,18,7.96,3,44,normal
+Estudante ID 1904,175,25,7.14,3,57,normal
+Estudante ID 1341,97,103,4.16,30,6,risco de evasão
+Estudante ID 1472,197,3,7.38,2,57,normal
+Estudante ID 1825,122,78,4.4,19,4,risco de evasão
+Estudante ID 1461,129,71,3.51,27,11,risco de evasão
+Estudante ID 1807,101,99,3.61,39,4,risco de evasão
+Estudante ID 1054,182,18,7.83,4,62,normal
+Estudante ID 1084,177,23,7.14,2,57,normal
+Estudante ID 1838,171,29,7.02,4,78,normal
+Estudante ID 1393,105,95,3.83,33,5,risco de evasão
+Estudante ID 1208,177,23,7.26,4,73,normal
+Estudante ID 1122,175,25,8.7,0,23,normal
+Estudante ID 1967,119,81,3.05,13,8,risco de evasão
+Estudante ID 1261,133,67,1.75,40,10,risco de evasão
+Estudante ID 1672,200,0,9.86,0,44,normal
+Estudante ID 1128,182,18,8.29,0,41,normal
+Estudante ID 1661,135,65,3.53,52,6,risco de evasão
+Estudante ID 1566,178,22,8.6,2,50,normal
+Estudante ID 1713,95,105,1.07,49,0,risco de evasão
+Estudante ID 1289,143,57,2.33,59,11,risco de evasão
+Estudante ID 1884,190,10,9.31,0,57,normal
+Estudante ID 1867,143,57,5.49,32,8,risco de evasão
+Estudante ID 1877,119,81,1.8,35,7,risco de evasão
+Estudante ID 1993,137,63,5.38,29,0,risco de evasão
+Estudante ID 1216,199,1,8.82,1,53,normal
+Estudante ID 1385,143,57,3.3,33,6,risco de evasão
+Estudante ID 1111,125,75,4.42,54,6,risco de evasão
+Estudante ID 1737,120,80,5.23,45,0,risco de evasão
+Estudante ID 1759,110,90,1.6,19,5,risco de evasão
+Estudante ID 1523,147,53,4.93,30,2,risco de evasão
+Estudante ID 1780,189,11,9.54,2,39,normal
+Estudante ID 1259,150,50,3.82,38,4,risco de evasão
+Estudante ID 1094,194,6,9.73,0,60,normal
+Estudante ID 1681,109,91,5.42,30,11,risco de evasão
+Estudante ID 1220,187,13,9.68,1,35,normal
+Estudante ID 1704,179,21,7.64,2,67,normal
+Estudante ID 1037,107,93,1.07,29,10,risco de evasão
+Estudante ID 1995,151,49,1.32,58,4,risco de evasão
+Estudante ID 1941,131,69,4.21,38,3,risco de evasão
+Estudante ID 1453,111,89,1.84,55,5,risco de evasão
+Estudante ID 1238,171,29,7.65,4,64,normal
+Estudante ID 1268,194,6,8.98,4,79,normal
+Estudante ID 1039,128,72,2.73,36,7,risco de evasão
+Estudante ID 1856,178,22,9.16,4,24,normal
+Estudante ID 1921,111,89,2.49,42,2,risco de evasão
+Estudante ID 1852,189,11,7.84,0,27,normal
+Estudante ID 1422,192,8,8.55,3,38,normal
+Estudante ID 1860,179,21,8.45,3,44,normal
+Estudante ID 1001,108,92,4.49,28,5,risco de evasão
+Estudante ID 1464,199,1,8.59,0,63,normal
+Estudante ID 1061,133,67,5.25,40,7,risco de evasão
+Estudante ID 1912,184,16,7.58,3,49,normal
+Estudante ID 1444,185,15,7.67,4,79,normal
+Estudante ID 1188,180,20,7.28,1,62,normal
+Estudante ID 1899,138,62,3.78,10,7,risco de evasão
+Estudante ID 1534,198,2,7.39,1,63,normal
+Estudante ID 1773,144,56,4.03,10,8,risco de evasão
+Estudante ID 1790,190,10,9.14,4,49,normal
+Estudante ID 1916,174,26,9.21,0,47,normal
+Estudante ID 1081,117,83,3.53,41,6,risco de evasão
+Estudante ID 1907,124,76,1.4,27,8,risco de evasão
+Estudante ID 1251,104,96,3.74,12,10,risco de evasão
+Estudante ID 1733,96,104,3.37,56,0,risco de evasão
+Estudante ID 1481,132,68,4.14,12,11,risco de evasão
+Estudante ID 1040,176,24,8.29,0,68,normal
+Estudante ID 1247,122,78,1.62,59,8,risco de evasão
+Estudante ID 1512,197,3,7.13,3,50,normal
+Estudante ID 1159,120,80,3.38,17,1,risco de evasão
+Estudante ID 1784,180,20,8.82,3,64,normal
+Estudante ID 1248,197,3,9.05,3,36,normal
+Estudante ID 1091,118,82,2.12,16,4,risco de evasão
+Estudante ID 1698,190,10,8.37,3,49,normal
+Estudante ID 1280,194,6,8.68,4,32,normal
+Estudante ID 1419,155,45,2.41,12,0,risco de evasão
+Estudante ID 1018,182,18,8.21,0,24,normal
+Estudante ID 1470,187,13,8.36,3,48,normal
+Estudante ID 1551,150,50,2.57,23,9,risco de evasão
+Estudante ID 1814,198,2,7.64,3,39,normal
+Estudante ID 1371,92,108,2.81,13,11,risco de evasão
+Estudante ID 1879,135,65,3.65,25,0,risco de evasão
+Estudante ID 1528,181,19,8.92,2,22,normal
+Estudante ID 1395,155,45,3.12,10,11,risco de evasão
+Estudante ID 1622,197,3,7.75,1,48,normal
+Estudante ID 1232,171,29,8.95,4,74,normal
+Estudante ID 1546,191,9,8.95,1,72,normal
+Estudante ID 1328,196,4,9.91,0,33,normal
+Estudante ID 1680,188,12,8.57,3,67,normal
+Estudante ID 1356,193,7,8.61,4,27,normal
+Estudante ID 1898,182,18,9.3,4,35,normal
+Estudante ID 1130,191,9,8.72,2,53,normal
+Estudante ID 1010,194,6,9.31,4,75,normal
+Estudante ID 1106,186,14,9.94,2,41,normal
+Estudante ID 1294,172,28,8.68,4,70,normal
+Estudante ID 1674,190,10,7.12,2,71,normal
+Estudante ID 1606,177,23,8.37,3,65,normal
+Estudante ID 1454,191,9,7.32,0,61,normal
+Estudante ID 1836,179,21,7.64,1,35,normal
+Estudante ID 1544,200,0,9.68,4,30,normal
+Estudante ID 1086,190,10,7.51,1,29,normal
+Estudante ID 1004,182,18,7.85,3,45,normal
+Estudante ID 1352,183,17,8.32,4,66,normal
+Estudante ID 1416,174,26,8.01,0,78,normal
+Estudante ID 1304,197,3,8.77,2,20,normal
+Estudante ID 1643,120,80,3.56,24,10,risco de evasão
+Estudante ID 1621,95,105,4.45,50,6,risco de evasão
+Estudante ID 1840,191,9,8.3,3,56,normal
+Estudante ID 1175,126,74,1.97,50,3,risco de evasão
+Estudante ID 1397,105,95,3.66,14,7,risco de evasão
+Estudante ID 1611,137,63,3.35,58,7,risco de evasão
+Estudante ID 1646,172,28,7.52,4,45,normal
+Estudante ID 1457,144,56,2.52,21,4,risco de evasão
+Estudante ID 1045,107,93,2.03,58,0,risco de evasão
+Estudante ID 1514,197,3,9.56,1,28,normal
+Estudante ID 1868,180,20,7.5,0,73,normal
+Estudante ID 1250,196,4,8.72,4,42,normal
+Estudante ID 1821,91,109,2.82,51,3,risco de evasão
+Estudante ID 1177,103,97,4.78,12,6,risco de evasão
+Estudante ID 1589,116,84,3.42,35,6,risco de evasão
+Estudante ID 1810,194,6,9.04,0,68,normal
+Estudante ID 1670,173,27,9.8,3,35,normal
+Estudante ID 1105,107,93,1.25,39,3,risco de evasão
+Estudante ID 1824,198,2,9.88,0,54,normal
+Estudante ID 1576,179,21,7.04,3,45,normal
+Estudante ID 1834,177,23,9.4,0,70,normal
+Estudante ID 1083,123,77,2.14,10,8,risco de evasão
+Estudante ID 1046,180,20,9.45,2,71,normal
+Estudante ID 1149,129,71,4.99,31,5,risco de evasão
+Estudante ID 1007,144,56,1.6,18,4,risco de evasão
+Estudante ID 1803,120,80,1.89,31,1,risco de evasão
+Estudante ID 1125,153,47,4.91,40,8,risco de evasão
+Estudante ID 1665,142,58,1.88,34,9,risco de evasão
+Estudante ID 1480,185,15,7.12,1,41,normal
+Estudante ID 1112,171,29,9.11,1,69,normal
+Estudante ID 1830,174,26,8.93,4,61,normal
+Estudante ID 1465,100,100,1.87,31,8,risco de evasão
+Estudante ID 1476,196,4,9.61,0,46,normal
+Estudante ID 1071,123,77,3.67,20,5,risco de evasão
+Estudante ID 1144,188,12,8.64,4,37,normal
+Estudante ID 1035,121,79,4.46,53,6,risco de evasão
+Estudante ID 1809,101,99,4.81,11,2,risco de evasão
+Estudante ID 1741,94,106,5.04,27,9,risco de evasão
+Estudante ID 1950,186,14,9.33,2,75,normal
+Estudante ID 1011,136,64,4.96,54,6,risco de evasão
+Estudante ID 1068,184,16,8.0,3,50,normal
+Estudante ID 1373,93,107,5.24,52,6,risco de evasão
+Estudante ID 1731,150,50,4.03,41,4,risco de evasão
+Estudante ID 1391,136,64,4.34,15,11,risco de evasão
+Estudante ID 1902,180,20,8.12,0,48,normal
+Estudante ID 1664,181,19,9.09,1,43,normal
+Estudante ID 1600,171,29,8.53,4,60,normal
+Estudante ID 1515,124,76,1.14,31,9,risco de evasão
+Estudante ID 1493,152,48,1.87,17,9,risco de evasão
+Estudante ID 1637,123,77,4.91,46,4,risco de evasão
+Estudante ID 1414,196,4,8.48,1,54,normal
+Estudante ID 1211,115,85,3.14,40,2,risco de evasão
+Estudante ID 1089,131,69,4.01,17,10,risco de evasão
+Estudante ID 1137,123,77,5.03,47,9,risco de evasão
+Estudante ID 1667,93,107,2.02,38,11,risco de evasão
+Estudante ID 1609,146,54,3.7,53,8,risco de evasão
+Estudante ID 1013,99,101,1.6,33,11,risco de evasão
+Estudante ID 1532,194,6,9.04,3,30,normal
+Estudante ID 1940,196,4,8.19,1,25,normal
+Estudante ID 1734,171,29,9.9,0,25,normal
+Estudante ID 1969,111,89,3.83,23,7,risco de evasão
+Estudante ID 1427,91,109,1.2,51,7,risco de evasão
+Estudante ID 1357,95,105,5.45,17,4,risco de evasão
+Estudante ID 1525,106,94,2.08,48,10,risco de evasão
+Estudante ID 1495,117,83,4.09,48,0,risco de evasão
+Estudante ID 1475,131,69,4.97,38,2,risco de evasão
+Estudante ID 1855,113,87,1.38,31,0,risco de evasão
+Estudante ID 1530,196,4,9.01,4,66,normal
+Estudante ID 1736,173,27,7.8,4,57,normal
+Estudante ID 1596,198,2,8.81,3,32,normal
+Estudante ID 1053,150,50,2.11,55,9,risco de evasão
+Estudante ID 1647,145,55,3.6,54,6,risco de evasão
+Estudante ID 1651,111,89,2.5,46,1,risco de evasão
+Estudante ID 1431,96,104,3.4,35,7,risco de evasão
+Estudante ID 1036,177,23,8.21,0,65,normal
+Estudante ID 1443,105,95,2.51,39,8,risco de evasão
+Estudante ID 1038,175,25,8.4,1,54,normal
+Estudante ID 1729,126,74,2.37,20,7,risco de evasão
+Estudante ID 1590,181,19,7.7,0,45,normal
+Estudante ID 1927,135,65,4.74,52,2,risco de evasão
+Estudante ID 1945,125,75,2.13,31,10,risco de evasão
+Estudante ID 1121,152,48,4.91,14,3,risco de evasão
+Estudante ID 1795,143,57,2.6,51,9,risco de evasão
+Estudante ID 1400,179,21,8.24,4,61,normal
+Estudante ID 1381,129,71,3.53,44,2,risco de evasão
+Estudante ID 1452,171,29,7.2,3,31,normal
+Estudante ID 1656,173,27,9.05,0,74,normal
+Estudante ID 1785,155,45,3.65,53,0,risco de evasão
+Estudante ID 1293,103,97,2.44,28,4,risco de evasão
+Estudante ID 1406,180,20,8.55,4,30,normal
+Estudante ID 1129,130,70,5.2,29,2,risco de evasão
+Estudante ID 1944,195,5,7.69,2,46,normal
+Estudante ID 1253,126,74,1.42,20,3,risco de evasão
+Estudante ID 1318,197,3,8.08,1,42,normal
+Estudante ID 1961,138,62,4.69,16,9,risco de evasão
+Estudante ID 1890,199,1,7.72,3,44,normal
+Estudante ID 1896,189,11,7.52,3,52,normal
+Estudante ID 1508,179,21,8.14,4,50,normal
+Estudante ID 1181,107,93,4.92,10,8,risco de evasão
+Estudante ID 1073,153,47,5.46,56,0,risco de evasão
+Estudante ID 1762,177,23,7.69,1,39,normal
+Estudante ID 1695,110,90,5.34,29,10,risco de evasão
+Estudante ID 1812,173,27,7.65,3,61,normal
+Estudante ID 1676,192,8,9.5,0,63,normal
+Estudante ID 1959,91,109,2.02,56,5,risco de evasão
+Estudante ID 1014,188,12,8.19,2,60,normal
+Estudante ID 1925,93,107,4.05,50,0,risco de evasão
+Estudante ID 1069,107,93,4.04,13,11,risco de evasão
+Estudante ID 1562,177,23,7.05,1,26,normal
+Estudante ID 1892,189,11,9.77,1,54,normal
+Estudante ID 1174,176,24,8.4,1,50,normal
+Estudante ID 1998,172,28,7.33,3,78,normal
+Estudante ID 1561,145,55,1.94,46,7,risco de evasão
+Estudante ID 1943,134,66,2.76,35,6,risco de evasão
+Estudante ID 1769,128,72,3.52,55,8,risco de evasão
+Estudante ID 1648,177,23,7.01,4,47,normal
+Estudante ID 1971,119,81,1.27,15,9,risco de evasão
+Estudante ID 1955,94,106,3.73,19,10,risco de evasão
+Estudante ID 1257,98,102,3.06,16,11,risco de evasão
+Estudante ID 1626,186,14,7.64,1,41,normal
+Estudante ID 1555,147,53,3.25,59,5,risco de evasão
+Estudante ID 1080,188,12,9.75,0,61,normal
+Estudante ID 1178,183,17,8.71,3,30,normal
+Estudante ID 1492,192,8,9.65,4,22,normal
+Estudante ID 1101,131,69,2.55,43,3,risco de evasão
+Estudante ID 1043,145,55,5.48,30,0,risco de evasão
+Estudante ID 1517,111,89,1.25,27,11,risco de evasão
+Estudante ID 1277,117,83,4.13,20,7,risco de evasão
+Estudante ID 1290,187,13,8.49,3,45,normal
+Estudante ID 1418,197,3,9.1,3,66,normal
+Estudante ID 1378,199,1,8.96,0,49,normal
+Estudante ID 1930,182,18,8.32,1,50,normal
+Estudante ID 1597,150,50,2.35,19,2,risco de evasão
+Estudante ID 1109,129,71,5.36,55,4,risco de evasão
+Estudante ID 1168,176,24,7.04,4,21,normal
+Estudante ID 1405,140,60,1.85,42,1,risco de evasão
+Estudante ID 1673,95,105,5.19,31,9,risco de evasão
+Estudante ID 1679,125,75,1.73,38,4,risco de evasão
+Estudante ID 1187,107,93,4.31,42,10,risco de evasão
+Estudante ID 1467,93,107,4.04,11,5,risco de evasão
+Estudante ID 1369,93,107,1.15,43,7,risco de evasão
+Estudante ID 1663,103,97,5.33,54,11,risco de evasão
+Estudante ID 1488,182,18,9.26,4,70,normal
+Estudante ID 1989,108,92,3.64,22,6,risco de evasão
+Estudante ID 1669,155,45,5.46,51,8,risco de evasão
+Estudante ID 1012,191,9,9.47,1,37,normal
+Estudante ID 1706,191,9,7.37,4,53,normal
+Estudante ID 1806,188,12,8.29,0,72,normal
+Estudante ID 1915,127,73,1.6,52,6,risco de evasão
+Estudante ID 1724,172,28,8.39,3,64,normal
+Estudante ID 1956,188,12,9.47,1,77,normal
+Estudante ID 1832,175,25,9.27,4,35,normal
+Estudante ID 1162,180,20,9.57,3,72,normal
+Estudante ID 1700,180,20,8.45,3,75,normal
+Estudante ID 1082,199,1,7.02,0,25,normal
+Estudante ID 1284,192,8,8.57,4,78,normal
+Estudante ID 1510,182,18,8.3,1,20,normal
+Estudante ID 1077,95,105,3.34,26,8,risco de evasão
+Estudante ID 1808,175,25,9.64,3,28,normal
+Estudante ID 1353,94,106,1.32,16,1,risco de evasão
+Estudante ID 1382,176,24,7.19,2,75,normal
+Estudante ID 1245,144,56,3.51,50,6,risco de evasão
+Estudante ID 1931,123,77,1.29,34,2,risco de evasão
+Estudante ID 1489,124,76,1.37,27,1,risco de evasão
+Estudante ID 1316,175,25,8.28,2,54,normal
+Estudante ID 1348,195,5,8.64,4,24,normal
+Estudante ID 1833,96,104,2.82,44,8,risco de evasão
+Estudante ID 1005,104,96,2.07,26,5,risco de evasão
+Estudante ID 1829,148,52,2.99,14,1,risco de evasão
+Estudante ID 1117,143,57,5.17,40,4,risco de evasão
+Estudante ID 1386,196,4,8.81,4,62,normal
+Estudante ID 1030,185,15,7.56,4,79,normal
+Estudante ID 1266,186,14,8.9,4,36,normal
+Estudante ID 1062,175,25,7.27,1,21,normal
+Estudante ID 1767,144,56,1.21,37,2,risco de evasão
+Estudante ID 1592,189,11,8.99,2,62,normal
+Estudante ID 1231,154,46,4.09,20,1,risco de evasão
+Estudante ID 1682,198,2,7.09,3,43,normal
+Estudante ID 1171,146,54,4.02,11,2,risco de evasão
+Estudante ID 1813,145,55,2.34,36,3,risco de evasão
+Estudante ID 1594,189,11,8.52,2,23,normal
+Estudante ID 1722,175,25,9.8,3,32,normal
+Estudante ID 1541,105,95,5.48,12,10,risco de evasão
+Estudante ID 1324,195,5,9.34,2,39,normal
+Estudante ID 1287,128,72,2.95,47,5,risco de evasão
+Estudante ID 1519,120,80,5.19,18,8,risco de evasão
+Estudante ID 1254,180,20,8.99,4,40,normal
+Estudante ID 1886,174,26,7.46,2,54,normal
+Estudante ID 1966,172,28,8.54,3,74,normal
+Estudante ID 1727,118,82,5.09,41,10,risco de evasão
+Estudante ID 1119,147,53,3.62,41,1,risco de evasão
+Estudante ID 1718,178,22,8.42,2,63,normal
+Estudante ID 1623,106,94,5.36,22,7,risco de evasão
+Estudante ID 1193,137,63,1.69,31,11,risco de evasão
+Estudante ID 1338,200,0,9.16,4,52,normal
+Estudante ID 1505,93,107,3.98,28,4,risco de evasão
+Estudante ID 1659,102,98,3.96,29,1,risco de evasão
+Estudante ID 1721,102,98,2.31,29,8,risco de evasão
+Estudante ID 1092,171,29,9.04,2,29,normal
+Estudante ID 1633,102,98,1.33,50,3,risco de evasão
+Estudante ID 1403,152,48,3.61,41,1,risco de evasão
+Estudante ID 1866,178,22,7.03,2,61,normal
+Estudante ID 1554,176,24,8.29,3,56,normal
+Estudante ID 1666,183,17,8.68,0,57,normal
+Estudante ID 1507,153,47,5.13,29,4,risco de evasão
+Estudante ID 1440,177,23,9.45,4,33,normal
+Estudante ID 1429,129,71,5.13,59,0,risco de evasão
+Estudante ID 1607,107,93,4.0,36,2,risco de evasão
+Estudante ID 1379,147,53,3.08,26,3,risco de evasão
+Estudante ID 1587,103,97,1.37,26,4,risco de evasão
+Estudante ID 1688,174,26,9.88,4,79,normal
+Estudante ID 1709,92,108,4.13,25,7,risco de evasão
+Estudante ID 1650,173,27,8.08,1,55,normal
+Estudante ID 1857,118,82,2.65,34,4,risco de evasão
+Estudante ID 1243,133,67,4.77,13,11,risco de evasão
+Estudante ID 1477,143,57,1.19,42,4,risco de evasão
+Estudante ID 1914,177,23,8.26,2,37,normal
+Estudante ID 1845,142,58,1.71,26,6,risco de evasão
+Estudante ID 1313,119,81,1.96,54,7,risco de evasão
+Estudante ID 1374,199,1,7.46,4,38,normal
+Estudante ID 1844,178,22,7.9,1,31,normal
+Estudante ID 1265,118,82,1.77,57,10,risco de evasão
+Estudante ID 1675,125,75,2.29,14,0,risco de evasão
+Estudante ID 1543,129,71,4.03,30,9,risco de evasão
+Estudante ID 1882,196,4,9.87,0,57,normal
+Estudante ID 1924,181,19,9.73,1,59,normal
+Estudante ID 1360,173,27,8.1,4,53,normal
+Estudante ID 1283,148,52,3.06,21,11,risco de evasão
+Estudante ID 1482,186,14,8.85,4,63,normal
+Estudante ID 1745,99,101,2.14,47,7,risco de evasão
+Estudante ID 1067,135,65,2.0,44,5,risco de evasão
+Estudante ID 1120,173,27,7.05,1,48,normal
+Estudante ID 1309,134,66,5.39,53,7,risco de evasão
+Estudante ID 1954,183,17,9.5,0,72,normal
+Estudante ID 1540,187,13,8.23,0,57,normal
+Estudante ID 1434,174,26,7.2,3,49,normal
+Estudante ID 1192,195,5,7.35,4,65,normal
+Estudante ID 1946,191,9,7.25,3,20,normal
+Estudante ID 1028,198,2,7.76,2,66,normal
+Estudante ID 1740,173,27,7.84,1,68,normal
+Estudante ID 1228,175,25,8.06,0,59,normal
+Estudante ID 1441,134,66,5.27,42,0,risco de evasão
+Estudante ID 1150,173,27,9.65,0,69,normal
+Estudante ID 1218,182,18,8.61,1,60,normal
+Estudante ID 1471,134,66,2.83,16,5,risco de evasão
+Estudante ID 1006,180,20,9.0,2,53,normal
+Estudante ID 1497,132,68,2.05,17,5,risco de evasão
+Estudante ID 1286,197,3,8.75,2,24,normal
+Estudante ID 1157,149,51,4.3,31,8,risco de evasão
+Estudante ID 1539,111,89,3.78,21,9,risco de evasão
+Estudante ID 1948,193,7,7.88,2,26,normal
+Estudante ID 1310,192,8,8.89,0,28,normal
+Estudante ID 1478,194,6,8.69,4,46,normal
+Estudante ID 1104,183,17,9.29,4,40,normal
+Estudante ID 1460,177,23,7.03,4,73,normal
+Estudante ID 1654,180,20,7.99,3,67,normal
+Estudante ID 1585,150,50,4.42,53,6,risco de evasão
+Estudante ID 1848,179,21,7.56,1,26,normal
+Estudante ID 1332,187,13,7.82,1,27,normal
+Estudante ID 1871,120,80,2.53,27,4,risco de evasão
+Estudante ID 1980,196,4,9.36,0,21,normal
+Estudante ID 1610,172,28,9.4,3,21,normal
+Estudante ID 1000,196,4,7.28,1,30,normal
+Estudante ID 1024,191,9,7.98,3,34,normal
+Estudante ID 1375,120,80,3.43,30,7,risco de evasão
+Estudante ID 1754,187,13,8.57,1,22,normal
+Estudante ID 1693,140,60,3.17,18,5,risco de evasão
+Estudante ID 1783,105,95,1.29,53,9,risco de evasão
+Estudante ID 1983,93,107,2.67,51,0,risco de evasão
+Estudante ID 1536,200,0,7.41,4,67,normal
+Estudante ID 1319,150,50,4.42,29,2,risco de evasão
+Estudante ID 1147,104,96,2.74,52,0,risco de evasão
+Estudante ID 1299,112,88,1.43,47,5,risco de evasão
+Estudante ID 1291,130,70,3.97,20,0,risco de evasão
+Estudante ID 1730,183,17,7.44,3,38,normal
+Estudante ID 1383,137,63,4.19,51,5,risco de evasão
+Estudante ID 1602,182,18,9.75,0,71,normal
+Estudante ID 1552,190,10,8.66,1,72,normal
+Estudante ID 1124,174,26,8.6,3,68,normal
+Estudante ID 1217,126,74,3.16,59,4,risco de evasão
+Estudante ID 1577,123,77,2.8,24,1,risco de evasão
+Estudante ID 1009,91,109,1.21,34,1,risco de evasão
+Estudante ID 1466,177,23,9.22,3,57,normal
+Estudante ID 1344,196,4,8.69,2,49,normal
+Estudante ID 1421,155,45,4.52,52,0,risco de evasão
+Estudante ID 1275,155,45,2.06,30,2,risco de evasão
+Estudante ID 1116,174,26,7.74,3,72,normal
+Estudante ID 1875,138,62,4.68,47,2,risco de evasão
+Estudante ID 1653,148,52,3.52,59,3,risco de evasão
+Estudante ID 1301,141,59,3.95,30,9,risco de evasão
+Estudante ID 1511,101,99,4.53,42,1,risco de evasão
+Estudante ID 1518,177,23,7.68,2,30,normal
+Estudante ID 1820,184,16,8.6,1,65,normal
+Estudante ID 1307,136,64,5.21,42,6,risco de evasão
+Estudante ID 1719,108,92,2.24,25,8,risco de evasão
+Estudante ID 1744,200,0,7.11,3,42,normal
+Estudante ID 1343,150,50,1.68,45,5,risco de evasão
+Estudante ID 1158,173,27,8.36,2,32,normal
+Estudante ID 1553,99,101,3.34,23,5,risco de evasão
+Estudante ID 1760,192,8,7.81,2,26,normal
+Estudante ID 1826,177,23,7.29,2,57,normal
+Estudante ID 1141,112,88,4.78,28,5,risco de evasão
+Estudante ID 1687,119,81,3.04,51,7,risco de evasão
+Estudante ID 1781,150,50,4.05,55,8,risco de evasão
+Estudante ID 1565,145,55,1.42,41,1,risco de evasão
+Estudante ID 1894,196,4,8.88,1,21,normal
+Estudante ID 1662,199,1,7.65,3,29,normal
+Estudante ID 1929,102,98,4.92,53,3,risco de evasão
+Estudante ID 1215,119,81,2.63,59,2,risco de evasão
+Estudante ID 1583,121,79,3.45,53,0,risco de evasão
+Estudante ID 1127,144,56,4.68,35,7,risco de evasão
+Estudante ID 1469,105,95,1.54,51,4,risco de evasão
+Estudante ID 1135,103,97,1.74,35,8,risco de evasão
+Estudante ID 1041,139,61,1.46,24,6,risco de evasão
+Estudante ID 1920,187,13,9.07,2,68,normal
+Estudante ID 1255,93,107,2.21,24,5,risco de evasão
+Estudante ID 1486,196,4,7.67,2,47,normal
+Estudante ID 1258,200,0,9.11,4,76,normal
+Estudante ID 1096,187,13,9.7,2,46,normal
+Estudante ID 1060,187,13,7.81,1,41,normal
+Estudante ID 1702,171,29,9.49,0,69,normal
+Estudante ID 1298,187,13,7.96,3,26,normal
+Estudante ID 1246,172,28,8.13,3,24,normal
+Estudante ID 1710,174,26,7.63,0,39,normal
+Estudante ID 1768,178,22,9.25,1,20,normal
+Estudante ID 1008,194,6,8.68,1,41,normal
+Estudante ID 1910,187,13,9.41,2,61,normal
+Estudante ID 1526,193,7,9.38,2,22,normal
+Estudante ID 1242,180,20,9.81,1,26,normal
+Estudante ID 1315,134,66,1.95,58,3,risco de evasão
+Estudante ID 1269,96,104,4.63,27,1,risco de evasão
+Estudante ID 1862,171,29,8.17,4,43,normal
+Estudante ID 1227,91,109,4.71,30,5,risco de evasão
+Estudante ID 1593,124,76,2.06,24,7,risco de evasão
+Estudante ID 1437,95,105,2.42,22,5,risco de evasão
+Estudante ID 1641,118,82,1.51,20,2,risco de evasão
+Estudante ID 1645,111,89,3.66,54,5,risco de evasão
+Estudante ID 1819,124,76,1.08,37,5,risco de evasão
+Estudante ID 1563,114,86,1.8,47,11,risco de evasão
+Estudante ID 1933,152,48,3.02,11,4,risco de evasão
+Estudante ID 1173,147,53,1.96,41,5,risco de evasão
+Estudante ID 1153,144,56,3.74,30,3,risco de evasão
+Estudante ID 1668,189,11,7.89,3,21,normal
+Estudante ID 1078,180,20,7.08,0,54,normal
+Estudante ID 1923,144,56,2.4,40,10,risco de evasão
+Estudante ID 1433,154,46,5.43,16,5,risco de evasão
+Estudante ID 1133,148,52,4.4,45,2,risco de evasão
+Estudante ID 1847,120,80,3.17,45,11,risco de evasão
+Estudante ID 1854,182,18,8.31,2,36,normal
+Estudante ID 1185,129,71,5.0,50,3,risco de evasão
+Estudante ID 1777,150,50,4.62,17,5,risco de evasão
+Estudante ID 1167,95,105,4.46,15,1,risco de evasão
+Estudante ID 1474,173,27,7.57,0,74,normal
+Estudante ID 1134,180,20,8.79,2,28,normal
+Estudante ID 1023,118,82,2.18,32,6,risco de evasão
+Estudante ID 1160,192,8,9.84,0,24,normal
+Estudante ID 1367,93,107,2.62,13,7,risco de evasão
+Estudante ID 1970,173,27,8.97,3,43,normal
+Estudante ID 1758,178,22,8.84,1,28,normal
+Estudante ID 1765,133,67,2.12,26,8,risco de evasão
+Estudante ID 1634,194,6,8.21,2,40,normal
+Estudante ID 1934,196,4,8.76,4,38,normal
+Estudante ID 1952,183,17,8.98,3,72,normal
+Estudante ID 1350,180,20,9.26,4,52,normal
+Estudante ID 1095,91,109,1.77,16,7,risco de evasão
+Estudante ID 1619,119,81,2.95,37,9,risco de evasão
+Estudante ID 1788,200,0,9.16,1,26,normal
+Estudante ID 1598,179,21,7.72,1,47,normal
+Estudante ID 1742,174,26,7.46,2,37,normal
+Estudante ID 1424,196,4,9.54,0,54,normal
+Estudante ID 1520,173,27,9.97,2,22,normal
+Estudante ID 1323,113,87,2.69,12,8,risco de evasão
+Estudante ID 1804,173,27,9.09,0,58,normal
+Estudante ID 1197,105,95,1.65,41,11,risco de evasão
+Estudante ID 1151,98,102,2.01,24,7,risco de evasão
+Estudante ID 1484,186,14,8.4,3,26,normal
+Estudante ID 1300,195,5,7.42,4,76,normal
+Estudante ID 1608,178,22,8.28,2,48,normal
+Estudante ID 1618,172,28,8.05,2,47,normal
+Estudante ID 1297,143,57,1.92,10,0,risco de evasão
+Estudante ID 1057,136,64,2.73,43,10,risco de evasão
+Estudante ID 1325,106,94,2.11,16,11,risco de evasão
+Estudante ID 1404,184,16,7.47,4,71,normal
+Estudante ID 1864,177,23,9.07,3,37,normal
+Estudante ID 1204,182,18,8.89,1,47,normal
+Estudante ID 1363,112,88,3.63,29,5,risco de evasão
+Estudante ID 1984,196,4,9.12,0,66,normal
+Estudante ID 1487,141,59,2.3,19,3,risco de evasão
+Estudante ID 1604,183,17,9.06,2,72,normal
+Estudante ID 1326,192,8,8.14,4,67,normal
+Estudante ID 1574,179,21,7.59,2,53,normal
+Estudante ID 1342,191,9,9.07,3,76,normal
+Estudante ID 1601,133,67,3.99,23,1,risco de evasão
+Estudante ID 1560,196,4,8.21,0,52,normal
+Estudante ID 1786,172,28,8.9,2,43,normal
+Estudante ID 1423,108,92,3.92,36,8,risco de evasão
+Estudante ID 1628,200,0,9.92,1,75,normal
+Estudante ID 1905,128,72,2.68,34,10,risco de evasão
+Estudante ID 1262,182,18,9.41,1,21,normal
+Estudante ID 1705,152,48,4.07,48,8,risco de evasão
+Estudante ID 1906,180,20,8.34,0,27,normal
+Estudante ID 1572,195,5,9.45,1,34,normal
+Estudante ID 1942,200,0,9.6,3,67,normal
+Estudante ID 1985,130,70,2.3,55,6,risco de evasão
+Estudante ID 1625,132,68,2.34,19,4,risco de evasão
+Estudante ID 1743,115,85,5.13,52,10,risco de evasão
+Estudante ID 1901,97,103,1.57,27,1,risco de evasão
+Estudante ID 1314,171,29,8.53,1,45,normal
+Estudante ID 1292,195,5,8.59,0,73,normal
+Estudante ID 1370,179,21,7.11,4,59,normal
+Estudante ID 1103,144,56,1.01,59,11,risco de evasão
+Estudante ID 1823,102,98,3.6,39,2,risco de evasão
+Estudante ID 1725,105,95,4.13,51,9,risco de evasão
+Estudante ID 1394,176,24,9.13,1,28,normal
+Estudante ID 1714,172,28,9.1,3,20,normal
+Estudante ID 1317,133,67,5.24,58,10,risco de evasão
+Estudante ID 1207,121,79,2.72,11,0,risco de evasão
+Estudante ID 1170,171,29,8.7,4,20,normal
+Estudante ID 1582,196,4,9.39,3,71,normal
+Estudante ID 1327,143,57,1.17,18,3,risco de evasão
+Estudante ID 1657,119,81,2.8,26,8,risco de evasão
+Estudante ID 1237,126,74,3.87,10,4,risco de evasão
+Estudante ID 1199,107,93,1.16,35,0,risco de evasão
+Estudante ID 1615,147,53,1.66,25,9,risco de evasão
+Estudante ID 1545,93,107,1.7,40,4,risco de evasão
+Estudante ID 1569,115,85,1.08,19,9,risco de evasão
+Estudante ID 1409,119,81,3.77,56,0,risco de evasão
+Estudante ID 1922,182,18,8.26,2,69,normal
+Estudante ID 1711,99,101,4.81,30,5,risco de evasão
+Estudante ID 1333,129,71,4.61,22,8,risco de evasão
+Estudante ID 1376,197,3,8.91,3,38,normal
+Estudante ID 1612,196,4,8.27,1,38,normal
+Estudante ID 1885,103,97,4.11,18,2,risco de evasão
+Estudante ID 1473,141,59,4.16,44,3,risco de evasão
+Estudante ID 1274,191,9,8.04,0,71,normal
+Estudante ID 1267,140,60,2.41,52,6,risco de evasão
+Estudante ID 1494,181,19,8.81,2,50,normal
+Estudante ID 1501,104,96,2.56,49,8,risco de evasão
+Estudante ID 1203,151,49,2.68,53,5,risco de evasão
+Estudante ID 1535,136,64,4.21,33,4,risco de evasão
+Estudante ID 1190,181,19,8.0,2,60,normal
+Estudante ID 1351,123,77,5.2,31,6,risco de evasão
+Estudante ID 1148,199,1,7.77,1,22,normal
+Estudante ID 1996,200,0,7.09,3,40,normal
+Estudante ID 1131,139,61,4.14,35,10,risco de evasão
+Estudante ID 1413,106,94,4.54,13,11,risco de evasão
+Estudante ID 1655,142,58,1.02,48,8,risco de evasão
+Estudante ID 1843,145,55,1.18,24,9,risco de evasão
+Estudante ID 1483,127,73,3.91,34,7,risco de evasão
+Estudante ID 1701,107,93,2.6,25,0,risco de evasão
+Estudante ID 1547,141,59,1.69,23,11,risco de evasão
+Estudante ID 1354,174,26,8.35,0,71,normal
+Estudante ID 1726,184,16,7.31,4,77,normal
+Estudante ID 1537,152,48,2.41,57,11,risco de evasão
+Estudante ID 1172,173,27,7.33,3,32,normal
+Estudante ID 1102,195,5,7.24,4,54,normal
+Estudante ID 1241,138,62,2.17,42,0,risco de evasão
+Estudante ID 1256,189,11,8.97,1,59,normal
+Estudante ID 1233,113,87,3.54,20,3,risco de evasão
+Estudante ID 1548,176,24,9.56,1,32,normal
+Estudante ID 1075,108,92,5.32,22,10,risco de evasão
+Estudante ID 1312,189,11,8.57,2,22,normal
+Estudante ID 1182,188,12,9.16,1,65,normal
+Estudante ID 1652,192,8,7.47,4,43,normal
+Estudante ID 1891,150,50,2.55,19,11,risco de evasão
+Estudante ID 1276,173,27,7.64,1,25,normal
+Estudante ID 1085,113,87,2.97,32,1,risco de evasão
+Estudante ID 1816,171,29,7.54,4,44,normal
+Estudante ID 1411,126,74,3.66,56,0,risco de evasão
+Estudante ID 1450,171,29,9.83,1,75,normal
+Estudante ID 1580,174,26,9.77,3,75,normal
+Estudante ID 1968,173,27,7.03,2,74,normal
+Estudante ID 1568,179,21,8.53,2,25,normal
+Estudante ID 1236,194,6,9.24,3,74,normal
+Estudante ID 1564,195,5,9.4,4,24,normal
+Estudante ID 1490,182,18,7.41,2,33,normal
+Estudante ID 1320,171,29,8.74,1,79,normal
+Estudante ID 1140,191,9,7.26,0,29,normal
+Estudante ID 1913,147,53,2.29,23,9,risco de evasão
+Estudante ID 1763,112,88,4.36,15,3,risco de evasão
+Estudante ID 1938,189,11,7.18,3,53,normal
+Estudante ID 1270,197,3,9.17,0,50,normal
+Estudante ID 1972,190,10,8.53,4,22,normal
+Estudante ID 1273,119,81,4.4,20,5,risco de evasão
+Estudante ID 1756,178,22,8.64,0,31,normal
+Estudante ID 1999,154,46,4.54,17,6,risco de evasão
+Estudante ID 1717,111,89,4.78,14,3,risco de evasão
+Estudante ID 1070,173,27,7.53,0,21,normal
+Estudante ID 1155,102,98,2.26,31,9,risco de evasão
+Estudante ID 1306,188,12,7.33,0,68,normal
+Estudante ID 1264,181,19,7.13,1,49,normal
+Estudante ID 1739,146,54,3.19,46,0,risco de evasão
+Estudante ID 1748,185,15,8.07,1,23,normal
+Estudante ID 1390,193,7,9.3,2,60,normal
+Estudante ID 1617,107,93,2.56,31,8,risco de evasão
+Estudante ID 1047,124,76,4.55,34,3,risco de evasão
+Estudante ID 1949,100,100,4.8,11,8,risco de evasão
+Estudante ID 1644,193,7,7.85,2,71,normal
+Estudante ID 1296,172,28,9.94,3,46,normal
+Estudante ID 1853,142,58,5.28,44,2,risco de evasão
+Estudante ID 1322,178,22,7.5,1,77,normal
+Estudante ID 1521,119,81,2.17,37,4,risco de evasão
+Estudante ID 1953,150,50,3.14,42,6,risco de evasão
+Estudante ID 1818,174,26,7.67,4,33,normal
+Estudante ID 1624,181,19,7.18,2,70,normal
+Estudante ID 1963,131,69,3.25,54,1,risco de evasão
+Estudante ID 1549,128,72,1.74,16,10,risco de evasão
+Estudante ID 1595,130,70,5.16,57,5,risco de evasão
+Estudante ID 1224,176,24,9.0,0,21,normal
+Estudante ID 1775,113,87,1.6,54,5,risco de evasão
+Estudante ID 1074,200,0,9.85,0,78,normal
+Estudante ID 1997,134,66,1.72,33,11,risco de evasão
+Estudante ID 1340,197,3,9.53,2,53,normal
+Estudante ID 1842,186,14,8.62,2,46,normal
+Estudante ID 1975,146,54,1.97,38,4,risco de evasão
+Estudante ID 1789,95,105,3.76,15,1,risco de evasão
+Estudante ID 1874,177,23,8.0,3,67,normal
+Estudante ID 1531,102,98,4.36,35,7,risco de evasão
+Estudante ID 1960,171,29,8.82,1,39,normal
+Estudante ID 1029,117,83,3.51,42,1,risco de evasão
+Estudante ID 1827,114,86,1.94,47,1,risco de evasão
+Estudante ID 1212,182,18,9.4,1,41,normal
+Estudante ID 1919,108,92,4.7,53,7,risco de evasão
+Estudante ID 1918,193,7,9.6,0,30,normal
+Estudante ID 1870,189,11,8.34,3,73,normal
+Estudante ID 1459,141,59,4.03,39,3,risco de evasão
+Estudante ID 1831,94,106,1.63,18,11,risco de evasão
+Estudante ID 1447,125,75,1.31,41,0,risco de evasão
+Estudante ID 1372,189,11,7.23,2,71,normal
+Estudante ID 1048,172,28,9.28,1,25,normal
+Estudante ID 1897,105,95,4.4,20,11,risco de evasão
+Estudante ID 1766,190,10,9.77,0,38,normal
+Estudante ID 1837,140,60,1.73,41,10,risco de evasão
+Estudante ID 1778,191,9,9.9,3,59,normal
+Estudante ID 1336,198,2,8.49,4,40,normal
+Estudante ID 1732,184,16,7.84,3,33,normal
+Estudante ID 1052,177,23,9.98,4,79,normal
+Estudante ID 1880,194,6,9.27,1,70,normal
+Estudante ID 1981,143,57,2.16,57,9,risco de evasão
+Estudante ID 1772,176,24,7.94,4,35,normal
+Estudante ID 1887,102,98,2.24,56,1,risco de evasão
+Estudante ID 1752,175,25,9.74,3,48,normal
+Estudante ID 1176,174,26,9.94,0,74,normal
+Estudante ID 1581,112,88,4.53,31,4,risco de evasão
+Estudante ID 1567,148,52,2.87,11,0,risco de evasão
+Estudante ID 1136,196,4,9.11,0,46,normal
+Estudante ID 1805,144,56,1.53,29,5,risco de evasão
+Estudante ID 1951,121,79,3.98,25,7,risco de evasão
+Estudante ID 1990,198,2,9.85,0,46,normal
+Estudante ID 1166,190,10,8.09,2,46,normal
+Estudante ID 1169,155,45,3.47,58,2,risco de evasão
+Estudante ID 1613,95,105,2.45,25,5,risco de evasão
+Estudante ID 1303,130,70,3.12,17,9,risco de evasão
+Estudante ID 1366,190,10,9.33,3,57,normal
+Estudante ID 1835,93,107,1.7,18,7,risco de evasão
+Estudante ID 1703,106,94,5.36,39,11,risco de evasão
+Estudante ID 1377,108,92,2.62,10,6,risco de evasão
+Estudante ID 1979,143,57,2.1,41,1,risco de evasão
+Estudante ID 1584,195,5,9.12,3,72,normal
+Estudante ID 1346,198,2,9.46,1,43,normal
+Estudante ID 1186,181,19,8.29,3,33,normal
+Estudante ID 1223,122,78,1.0,42,6,risco de evasão
+Estudante ID 1165,130,70,1.58,40,3,risco de evasão
+Estudante ID 1627,104,96,3.63,31,6,risco de evasão
+Estudante ID 1685,148,52,1.44,50,10,risco de evasão
+Estudante ID 1683,144,56,2.63,55,3,risco de evasão
+Estudante ID 1331,104,96,3.35,47,7,risco de evasão
+Estudante ID 1822,191,9,7.26,2,27,normal
+Estudante ID 1196,176,24,9.56,0,71,normal
+Estudante ID 1026,199,1,7.1,0,66,normal
+Estudante ID 1432,181,19,9.71,2,58,normal
+Estudante ID 1538,176,24,8.76,0,76,normal
+Estudante ID 1558,180,20,8.66,0,74,normal
+Estudante ID 1716,182,18,8.46,0,65,normal
+Estudante ID 1636,181,19,8.67,2,32,normal
+Estudante ID 1708,186,14,7.44,3,43,normal
+Estudante ID 1895,137,63,4.16,47,2,risco de evasão
+Estudante ID 1417,133,67,1.23,19,4,risco de evasão
+Estudante ID 1782,179,21,8.43,1,65,normal
+Estudante ID 1707,114,86,4.69,52,4,risco de evasão
+Estudante ID 1249,96,104,4.87,17,7,risco de evasão
+Estudante ID 1099,95,105,2.69,33,3,risco de evasão
+Estudante ID 1749,97,103,1.39,27,9,risco de evasão
+Estudante ID 1872,178,22,7.82,1,66,normal
+Estudante ID 1900,172,28,7.42,4,76,normal
+Estudante ID 1686,173,27,8.39,3,79,normal
+Estudante ID 1435,152,48,4.01,34,1,risco de evasão
+Estudante ID 1311,125,75,2.54,50,4,risco de evasão
+Estudante ID 1115,137,63,1.89,41,5,risco de evasão
+Estudante ID 1639,138,62,3.77,40,11,risco de evasão
+Estudante ID 1635,115,85,4.31,42,9,risco de evasão
+Estudante ID 1509,120,80,1.38,26,8,risco de evasão
+Estudante ID 1002,187,13,8.29,3,56,normal
+Estudante ID 1107,150,50,4.07,33,1,risco de evasão
+Estudante ID 1720,171,29,9.28,0,31,normal
+Estudante ID 1468,182,18,8.13,0,30,normal
+Estudante ID 1799,141,59,2.94,51,10,risco de evasão
+Estudante ID 1399,103,97,2.25,41,1,risco de evasão
+Estudante ID 1603,107,93,1.09,36,2,risco de evasão
+Estudante ID 1022,187,13,8.59,1,44,normal
+Estudante ID 1154,182,18,8.79,1,30,normal
+Estudante ID 1797,103,97,4.56,49,9,risco de evasão
+Estudante ID 1206,174,26,8.86,2,76,normal
+Estudante ID 1438,179,21,8.29,1,28,normal
+Estudante ID 1909,105,95,4.58,30,1,risco de evasão
+Estudante ID 1234,195,5,9.99,2,64,normal
+Estudante ID 1200,189,11,9.04,2,53,normal
+Estudante ID 1859,137,63,3.46,48,4,risco de evasão
+Estudante ID 1195,146,54,3.37,10,10,risco de evasão
+Estudante ID 1087,130,70,4.63,35,11,risco de evasão
+Estudante ID 1599,102,98,5.27,25,6,risco de evasão
+Estudante ID 1620,172,28,8.68,2,75,normal
+Estudante ID 1334,182,18,9.02,0,48,normal
+Estudante ID 1201,113,87,4.13,28,10,risco de evasão
+Estudante ID 1550,171,29,9.55,1,35,normal
+Estudante ID 1025,116,84,3.25,21,9,risco de evasão
+Estudante ID 1571,107,93,3.2,46,1,risco de evasão
+Estudante ID 1614,183,17,9.94,0,42,normal
+Estudante ID 1793,95,105,1.1,11,10,risco de evasão
+Estudante ID 1616,199,1,7.29,1,30,normal
+Estudante ID 1691,99,101,3.99,46,5,risco de evasão
+Estudante ID 1365,110,90,3.87,53,3,risco de evasão
+Estudante ID 1271,124,76,2.77,10,0,risco de evasão
+Estudante ID 1097,150,50,4.27,39,6,risco de evasão
+Estudante ID 1194,186,14,7.07,4,41,normal
+Estudante ID 1723,120,80,4.45,46,6,risco de evasão
+Estudante ID 1936,196,4,9.78,2,46,normal
+Estudante ID 1678,199,1,8.57,2,76,normal
+Estudante ID 1542,191,9,8.44,0,24,normal
+Estudante ID 1364,172,28,9.71,1,22,normal
+Estudante ID 1671,104,96,1.91,23,10,risco de evasão
+Estudante ID 1690,182,18,7.06,1,57,normal
+Estudante ID 1428,190,10,9.8,0,31,normal
+Estudante ID 1881,122,78,4.57,27,5,risco de evasão
+Estudante ID 1252,182,18,8.31,3,58,normal
+Estudante ID 1976,196,4,7.86,0,59,normal
+Estudante ID 1279,155,45,3.96,38,10,risco de evasão
+Estudante ID 1359,146,54,1.57,44,7,risco de evasão
+Estudante ID 1753,149,51,4.56,32,8,risco de evasão
+Estudante ID 1355,154,46,3.86,20,5,risco de evasão
+Estudante ID 1974,178,22,7.24,1,59,normal
+Estudante ID 1527,94,106,4.58,17,5,risco de evasão
+Estudante ID 1937,108,92,2.77,31,2,risco de evasão
+Estudante ID 1412,180,20,8.29,3,40,normal
+Estudante ID 1694,193,7,7.24,2,75,normal
+Estudante ID 1987,111,89,2.7,58,2,risco de evasão
+Estudante ID 1031,115,85,4.56,55,4,risco de evasão
+Estudante ID 1869,92,108,5.21,46,3,risco de evasão
+Estudante ID 1032,194,6,9.75,2,73,normal
+Estudante ID 1715,131,69,5.07,15,7,risco de evasão
+Estudante ID 1557,117,83,1.53,54,1,risco de evasão
+Estudante ID 1042,174,26,8.77,0,34,normal
+Estudante ID 1239,139,61,2.78,29,6,risco de evasão
+Estudante ID 1302,186,14,7.01,3,57,normal
+Estudante ID 1114,184,16,8.35,1,56,normal
+Estudante ID 1425,144,56,1.7,40,6,risco de evasão
+Estudante ID 1145,97,103,4.97,47,8,risco de evasão
+Estudante ID 1058,189,11,9.35,2,55,normal
+Estudante ID 1321,94,106,4.3,56,0,risco de evasão
+Estudante ID 1230,180,20,8.32,2,53,normal
+Estudante ID 1183,98,102,1.51,15,2,risco de evasão
