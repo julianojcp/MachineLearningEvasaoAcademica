@@ -1,0 +1,13 @@
+jupyter
+
+python-dotenv
+fastapi
+uvicorn
+joblib
+python-dotenv
+slowapi
+
+pandas
+scikit-learn
+matplotlib
+seaborn

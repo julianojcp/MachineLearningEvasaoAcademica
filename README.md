@@ -24,23 +24,68 @@ E não contempla HTTPS, recurso normalmente fornecido pelo servidor web dedicado
 
 # LLM Local
 
-Optei pelo `ollama run phi-4-mini` devido a limitações de hardware (8gb) e foi indicado pelo Google Gemini como melhor balanceamento entre limitação e quantização.
-Também indicado o `llama3.2` para equilibrio e idioma portugues.
-Caso não execute, utilizar o `phi-4-mini` para rapidez nas respostas. Este ultimo também foi bem treinado para raciocínio lógico, interpretação de dados e sínteses.
+Optei pelo `ollama run phi4-mini` devido a limitações de hardware (8gb) e foi indicado pelo Google Gemini como melhor balanceamento entre limitação e quantização, por ter sido treinado para raciocínio lógico, interpretação de dados e sínteses.
 
-Mas na verdade o único que rodou foi o `ollama run qwen3.5`, que apresenta bom raciocínio e quantização 4.
+Também indicado o `llama3.2` para equilibrio em desempenho com idioma portugues.
 
 # Modo de usar
 
+## Preparação do ambiente virtual python
+```
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
 ## Analise dos dados
-Para realizar a análise dos dados utiliza-se o Jupyter
-1. cd Jupyter
-2. python3 -m venv venv
-3. source venv/bin/activate
-4. pip install jupyter
-5. jupyter notebook RegressaoEvasaoAcademica.ipynb
+Para realizar a análise dos dados utiliza-se o Jupyter, contendo documentação das etapas realizadas
+Como resultado da execução gera o modelo a ser utilizado na API Python
+```
+jupyter notebook modelo/ClassificacaoEvasaoAcademica.ipynb
+```
+
+## API Python
+Executa um nó API RESTful para predição de novos dados ao modelo treinado
+Antes de executá-lo é necessário criar o arquivo .env para armazenar as credenciais
+```
+cd api
+cp -v .env-example .env
+vi .env
+cd -
+```
+
+Comando auxiliar para gerar uma Key aleatória:
+`python -c "import secrets; print(secrets.token_urlsafe(32))"`
+
+Então execute a aplicação
+```
+python api/main.py &
+```
+
+Foi escolhido o uso do uvicorn como servidor web preparado para requisições assíncronas, para uso em conjunto com o FastAPI.
+
+Para validação da API e teste rápido
+```
+bash api/test.sh
+```
+
+Utilizamos uma requisição CURL como a exibida abaixo:
+```
+curl -X POST "http://127.0.0.1:8001/predict" \
+-H "Content-Type: application/json" \
+-H "x-api-key: KeepItSimpleKey" \
+-d '{
+  "numero_presenca": 150,
+  "numero_faltas": 19,
+  "media_nota_todas_disciplinas": 5.5,
+  "media_dias_atraso_mensalidades": 3,
+  "media_acessos_mensais_plataforma_ead": 15
+}'
+```
 
 ## LLM
+Utiliza-se o ollama pré-instalado no ambiente para interpretação literal dos dados
+Para instalação ver o guia oficial de: https://ollama.com/download
 1. ollama run phi4-mini
 
 ## Banco de dados MySQL
@@ -51,10 +96,6 @@ Case local:
 Case docker:
 1. docker run -d --name mysql_fiap -e MYSQL_ROOT_PASSWORD=AprovarJuliano -e MYSQL_DATABASE=fiap_db -p 3306:3306 mysql:8
 2. docker exec mysql_fiap "/usr/bin/mysql -pAprovarJuliano < /banco.sql"
-
-## Python
-1. pip install -r requirements.txt
-2. python main.py
 
 ## PHP
 1. php artisan serve
