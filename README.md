@@ -24,7 +24,7 @@ MySQL 8
 
 Para analise dos dados e geração do modelo ML foi utilizado Python e as bibliotecas: pandas para leitura e organização dos dados em DataFrames, matplot para desenho de graficos para estudo, seaborn para auxiliar na visualização de correlação, scikit-learn para treinar o modelo e por fim o joblib para salvar o modelo gerado para consumo futuro.
 
-Para fornecer a API utilizamos Python e as seguintes bibliotecas: python-dotenv para ler arquivo .env e facilitar a configuração do sistema, fastapi para gerar os endpoints REST, uvicorn como seu parceiro atuando como webserver assincrono, slowapi para aplicar um rate-limit e pydantic para validação de input do usuário.
+Para fornecer a API utilizamos Python e as seguintes bibliotecas: python-dotenv para ler arquivo .env e facilitar a configuração do sistema, fastapi para gerar os endpoints REST, uvicorn como seu parceiro atuando como webserver assincrono e pydantic para validação de input do usuário.
 
 # LLM Local
 

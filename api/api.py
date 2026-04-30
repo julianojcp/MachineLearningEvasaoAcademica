@@ -1,12 +1,10 @@
+# fastapi
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.responses import JSONResponse
+
+# regra de negócio
 from model import Aluno
 from services.predict import PredictService
-
-# rate limit
-from slowapi import Limiter
-from slowapi.util import get_remote_address
-from slowapi.middleware import SlowAPIMiddleware
 
 from dotenv import load_dotenv
 import os
@@ -18,16 +16,12 @@ MODEL_PATH = os.getenv("MODEL_PATH")
 
 app = FastAPI()
 
-# limiter
-limiter = Limiter(key_func=get_remote_address)
-app.state.limiter = limiter
-app.add_middleware(SlowAPIMiddleware)
-
 ALLOWED_PATHS = ["/docs", "/openapi.json"]
 
 @app.middleware("http")
 async def auth(request: Request, call_next):
 
+    # permissão de certos endpoints sem autenticação
     if request.url.path in ALLOWED_PATHS:
         return await call_next(request)
 
@@ -47,7 +41,6 @@ service = PredictService(MODEL_PATH)
 
 # endpoint
 @app.post("/predict")
-@limiter.limit("5/minute")
 def prever(request: Request, aluno: Aluno):
 
     try:
