@@ -4,8 +4,8 @@ python-dotenv
 fastapi
 uvicorn
 joblib
-python-dotenv
 slowapi
+pydantic
 
 pandas
 scikit-learn
