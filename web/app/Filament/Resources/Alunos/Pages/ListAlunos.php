@@ -14,7 +14,7 @@ class ListAlunos extends ListRecords
     {
         return [
             CreateAction::make()
-                ->label('Nova consulta'),
+                ->label('Nova previsão'),
         ];
     }
 }
