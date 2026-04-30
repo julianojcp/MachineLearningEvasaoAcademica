@@ -15,7 +15,7 @@ Foi utilizado Jupyter para análise da base de dados e geração do modelo de cl
 
 Linux (ambiente de teste Debian 12)
 Dependencias: apt install python3-pip python3-venv php8.2 php8.2-cli php8.2-mbstring php8.2-xml php8.2-bcmath php8.2-curl php8.2-zip unzip curl npm
-Dependencias extras: composer (documentação oficial: https://getcomposer.org/)
+Dependencias extras: composer (https://getcomposer.org/) e ollama (https://ollama.com/download)
 
 # Recursos
 
