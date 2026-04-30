@@ -14,7 +14,8 @@ Foi utilizado Jupyter para análise da base de dados e geração do modelo de cl
 # Dependências
 
 Linux (ambiente de teste Debian 12)
-Dependencias: apt install python3-pip python3-venv
+Dependencias: apt install python3-pip python3-venv php8.2 php8.2-cli php8.2-mbstring php8.2-xml php8.2-bcmath php8.2-curl php8.2-zip unzip curl npm
+Dependencias extras: composer (https://getcomposer.org/)
 
 # Recursos
 
@@ -100,6 +101,15 @@ Para instalação utilizou-se o guia oficial de: https://ollama.com/download
 ollama run phi4-mini
 ```
 
+Teste a API do Ollama
+```
+curl http://localhost:11434/api/generate -d '{
+  "model": "phi4-mini",
+  "prompt": "Oi tudo bem?",
+  "stream": false
+}'
+```
+
 ## Banco de dados MySQL
 
 O banco de dados requerido foi o MySQL.
@@ -110,40 +120,52 @@ Case local:
 
 Case docker:
 1. docker run -d --name mysql_fiap -e MYSQL_ROOT_PASSWORD=AprovarJuliano -e MYSQL_DATABASE=fiap_db -p 3306:3306 mysql:8
-2. docker exec mysql_fiap "/usr/bin/mysql -pAprovarJuliano < /banco.sql"
+2. docker exec -i mysql_fiap /usr/bin/mysql -pAprovarJuliano fiap_db < banco.sql
 
-## PHP
-A interface web foi gerada utilizando Laravel com UI Bootstrap e JQuery para agilidade e compatibilidade.
+## Interface web PHP Laravel
+A interface web foi gerada utilizando Laravel unido ao Filament para agilidade com CRUD e sistemas MVP.
 
 Antes de executá-lo é necessário criar o arquivo .env para armazenar as credenciais
 ```
 cd web
 cp -v .env-example .env
 vi .env
-php artisan serve
 ```
 
 O arquivo .env foi pré-configurado para utilizar as credenciais definidas neste documento, Mysql/Docker e API.
 
-Uma vez tendo sucesso na execução, o sistema web estará disponível acessando pelo navegador http://localhost:8000
+A preparação deste módulo é feito com os comandos:
+```
+composer install
+npm install
+npm run build
+php artisan serve
+```
+
+Uma vez tendo sucesso na execução, o sistema web estará disponível acessando pelo navegador http://127.0.0.1:8000
 
 # Exemplo
 
-Acesse pelo navegador http://localhost:8000 e faça login com o usuario inicial admin e senha admin
+Acesse pelo navegador http://127.0.0.1:8000 e faça login com o usuario inicial: admin@admin.com e senha adminadmin
 
-Altere a senha inicial
+Acesse o menu: Alunos
 
-Acesse o menu: Probabilidade de evasão
+Acesse Nova consulta, preencha os dados do formulario e envie
 
-Preencha os dados do formulario e envie
+O resultado será exibido em tela, na listagem, na coluna Risco
 
-O resultado será exibido em tela
-
-Posteriormente, pode-se revisar as consultas realizadas pelo menu: Lista de consultas
-
-Acesse o menu: Lista de consultas
+Posteriormente, pode-se revisar todas as consultas realizadas neste mesmo menu de Alunos
 
 Utilize o filtro para localizar o nome do aluno de teste
 
-Solicite explicação da IA sobre o resultado obtido
+Solicite explicação da IA sobre o resultado obtido pelo botão na linha do registro
+
+## TODOs
+
+API Python
+- Documentar swagger fastapi
+
+Laravel
+- Exibir o tempo de resposta do LLM
+- Traduzir termos em ingles
 
