@@ -8,14 +8,14 @@ Sistema contém 3 modulos:
 2) API Python para predizer novos dados
 2) Interface web em PHP Laravel
 
-Foi utilizado Jupyter para análise da base de dados e geração do modelo de classificação a ser utilizado no sistema API. A interface Web gerencia, consulta e realiza a predição consumindo esta API.
+Foi utilizado Jupyter para análise da base de dados e geração do modelo de classificação a ser utilizado no sistema API. A interface Web gerencia, consulta e realiza a predição consumindo esta API, mantendo um registro histórico em banco de dados.
 
 
 # Dependências
 
 Linux (ambiente de teste Debian 12)
 Dependencias: apt install python3-pip python3-venv php8.2 php8.2-cli php8.2-mbstring php8.2-xml php8.2-bcmath php8.2-curl php8.2-zip unzip curl npm
-Dependencias extras: composer (https://getcomposer.org/)
+Dependencias extras: composer (documentação oficial: https://getcomposer.org/)
 
 # Recursos
 
@@ -26,6 +26,8 @@ MySQL 8
 Para analise dos dados e geração do modelo ML foi utilizado Python e as bibliotecas: pandas para leitura e organização dos dados em DataFrames, matplot para desenho de graficos para estudo, seaborn para auxiliar na visualização de correlação, scikit-learn para treinar o modelo e por fim o joblib para salvar o modelo gerado para consumo futuro.
 
 Para fornecer a API utilizamos Python e as seguintes bibliotecas: python-dotenv para ler arquivo .env e facilitar a configuração do sistema, fastapi para gerar os endpoints REST, uvicorn como seu parceiro atuando como webserver assincrono e pydantic para validação de input do usuário.
+
+A interface web utiliza o framework Laravel e o Filament para criação das páginas e CRUD do sistema. O sistema tem um padrão de funcionamento próprio, mas o Laravel permite aplicar Design Patterns variados, pelo qual utilizei o conceito de Actions como executor dos processos de Predição e Explicação por IA.
 
 # LLM Local
 
@@ -123,12 +125,13 @@ Case docker:
 2. docker exec -i mysql_fiap /usr/bin/mysql -pAprovarJuliano fiap_db < banco.sql
 
 ## Interface web PHP Laravel
+
 A interface web foi gerada utilizando Laravel unido ao Filament para agilidade com CRUD e sistemas MVP.
 
 Antes de executá-lo é necessário criar o arquivo .env para armazenar as credenciais
 ```
 cd web
-cp -v .env-example .env
+cp -v .env.example .env
 vi .env
 ```
 
