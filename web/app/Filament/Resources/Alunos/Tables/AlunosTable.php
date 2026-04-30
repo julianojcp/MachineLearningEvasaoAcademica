@@ -11,6 +11,7 @@ use Filament\Actions\ViewAction;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 use Filament\Actions\Action;
+use Filament\Notifications\Notification;
 
 class AlunosTable
 {
@@ -68,8 +69,21 @@ class AlunosTable
                     ->modalContent(function ($record, LLMExplainAction $explain) {
                         
                         if ($record->explicacao == null) {
-                            $record->explicacao = $explain->execute($record);
-                            $record->save();
+                            
+                            try
+                            {
+                                $record->explicacao = $explain->execute($record);
+                                $record->save();
+                            }
+                            catch(\Exception $e) {
+                                Notification::make()
+                                    ->warning()
+                                    ->title('IA Explica')
+                                    ->body('Ocorreu um erro ao executar IA: '.$e->getMessage())
+                                    ->send();
+
+                                $record->explicacao = 'Não foi possível gerar a explicação neste momento. Tente novamente mais tarde.';
+                            }
                         }
 
                         return view(
