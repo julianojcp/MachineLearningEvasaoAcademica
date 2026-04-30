@@ -24,6 +24,8 @@ class AlunoInfolist
                     ->numeric(),
                 TextEntry::make('risco')
                     ->placeholder('-'),
+                TextEntry::make('probabilidade')
+                    ->placeholder('-'),
                 TextEntry::make('explicacao')
                     ->placeholder('-')
                     ->columnSpanFull(),

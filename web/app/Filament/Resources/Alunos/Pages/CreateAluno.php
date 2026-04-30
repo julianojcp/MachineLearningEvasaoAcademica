@@ -31,6 +31,7 @@ class CreateAluno extends CreateRecord
         }
 
         $data['risco'] = $result['risco'];
+        $data['probabilidade'] = $result['probabilidades']['risco'];
 
         return $data;
     }
