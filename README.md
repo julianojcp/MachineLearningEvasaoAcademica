@@ -151,7 +151,7 @@ Uma vez tendo sucesso na execução, o sistema web estará disponível acessando
 
 # Exemplo
 
-Acesse pelo navegador http://127.0.0.1:8000 e faça login com o usuario inicial: admin@admin.com e senha adminadmin
+Acesse pelo navegador http://127.0.0.1:8000 e faça login com o usuario inicial: admin@admin e senha adminadmin
 
 Acesse o menu: Alunos
 

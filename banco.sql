@@ -31,7 +31,7 @@ CREATE TABLE `alunos` (
   `media_dias_atraso_mensalidades` decimal(5,2) NOT NULL DEFAULT '0.00',
   `media_acessos_mensais_plataforma_ead` decimal(8,2) NOT NULL DEFAULT '0.00',
   `risco` int DEFAULT NULL,
-  `probabilidade` int DEFAULT NULL,
+  `probabilidade` float DEFAULT NULL,
   `explicacao` text COLLATE utf8mb4_unicode_ci,
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,

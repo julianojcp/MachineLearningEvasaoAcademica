@@ -20,7 +20,7 @@ return new class extends Migration
             $table->decimal('media_dias_atraso_mensalidades', 5, 2)->default(0);
             $table->decimal('media_acessos_mensais_plataforma_ead', 8, 2)->default(0);
             $table->integer('risco')->nullable();
-            $table->integer('probabilidade')->nullable();
+            $table->float('probabilidade')->nullable();
             $table->text('explicacao')->nullable();
             $table->timestamps();
         });
