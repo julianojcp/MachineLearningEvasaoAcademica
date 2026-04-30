@@ -15,11 +15,11 @@ class PredictEvasaoAction
     {
         try {
             $response = Http::withHeaders([
-                    'x-api-key' => 'KeepItSimpleKey',
+                    'x-api-key' => env('PREDICT_API_KEY'),
                     'Content-Type' => 'application/json',
                 ])
-                ->timeout(5)
-                ->post('http://127.0.0.1:8001/predict', $aluno);
+                ->timeout(10)
+                ->post(env('PREDICT_API_URL'), $aluno);
         }
         catch(\Exception $e) {
             throw new \Exception('Erro de conexão com a API');

@@ -24,8 +24,8 @@ class LLMExplainAction
             ->implode(', ');
 
         try {
-            $response = Http::timeout(120)->post('http://localhost:11434/api/generate', [
-                'model' => 'phi4-mini',
+            $response = Http::timeout(env('LLM_TIMEOUT'))->post(env('LLM_API_URL'), [
+                'model' => env('LLM_MODEL', 'phi4-mini'),
                 'prompt' => $prompt,
                 'stream' => false,
             ]);
