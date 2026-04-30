@@ -3,6 +3,8 @@
 Autor: Juliano Cezar <juliano.jcp@gmail.com>
 Data: 29/04/2026
 
+Projeto para identificar alunos com risco de evasão acadêmica.
+
 Sistema contém 3 modulos:
 1) Modelo de predição Python de Evasão Academica
 2) API Python para predizer novos dados
@@ -14,7 +16,7 @@ Foi utilizado Jupyter para análise da base de dados e geração do modelo de cl
 # Dependências
 
 Linux (ambiente de teste Debian 12)
-Dependencias: apt install python3-pip python3-venv php8.2 php8.2-cli php8.2-mbstring php8.2-xml php8.2-bcmath php8.2-curl php8.2-zip unzip curl npm
+Dependencias: apt install python3-pip python3-venv php8.2 php8.2-cli php8.2-mbstring php8.2-xml php8.2-bcmath php8.2-curl php8.2-zip unzip curl npm docker.io
 Dependencias extras: composer (https://getcomposer.org/) e ollama (https://ollama.com/download)
 
 # Recursos
